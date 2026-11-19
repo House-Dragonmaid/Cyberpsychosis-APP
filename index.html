@@ -10,11 +10,19 @@
 </head>
 <body>
     <div class="tracker">
-        <h1>Humanity loss calculator</h1>
-        <input type="number" id="HumanityInput" placeholder="Enter average Humanity loss">
+        <h1>Humanity loss calculator <br>(For Cyberpunk: RED)</h1>
+        <select id="HumanityInput" >
+            <option value="">--Average Humanity Loss--</option>
+            <option value="2">2 - 0.5d6</option>
+            <option value="3">3 - 1d6</option>
+            <option value="7">7 - 2d6</option>
+            <option value="14">14 - 3d6</option>
         </select>
         <button id="addButton">Add</button>
-        <p id="totalWater">Humanity Loss:</p>
+        <p id="Humanityloss">Estimated Humanity Loss:</p>
+        <p id="Roll1">Roll 1:</p>
+        <p id="Roll2">Roll 2:</p>
+        <p id="Roll3">Roll 3:</p>
     </div>
 </body>
 </html>
