@@ -1,6 +1,9 @@
 const button = document.getElementById('addButton');
 const input = document.getElementById('HumanityInput');
-
+const result1 = document.getElementById('Roll1');
+const result2 = document.getElementById('Roll2');
+const result3 = document.getElementById('Roll3');
+const average = document.getElementById('Humanityloss');
 function rollDice (count, sides = 6) {
     const rolls = [];
     let total = 0;
@@ -25,7 +28,7 @@ button.addEventListener('click', () => {
         console.log(roll2)
         roll3 = Math.ceil((rollDice(1, 6)/2));
         console.log(roll3)
-        rollaverage = Math.ceil((2+ roll1 +roll2+ roll3)/4);
+        rollaverage = Math.ceil((roll1 +roll2+ roll3)/3);
         console.log("average: " + rollaverage)
     } 
     if (input.value == 3) {
@@ -36,7 +39,7 @@ button.addEventListener('click', () => {
         console.log(roll2)
         roll3 = (rollDice(1, 6));
         console.log(roll3)
-        rollaverage = Math.ceil((3+ roll1 +roll2+ roll3)/4);
+        rollaverage = Math.ceil((roll1 +roll2+ roll3)/3);
         console.log("average: " + rollaverage)
     }
     if (input.value == 7){
@@ -47,7 +50,7 @@ button.addEventListener('click', () => {
         console.log(roll2)
         roll3 = (rollDice(2, 6));
         console.log(roll3)
-        rollaverage = Math.ceil((7+ roll1 +roll2+ roll3)/4);
+        rollaverage = Math.ceil((roll1 +roll2+ roll3)/3);
         console.log("average: " + rollaverage)
     }
     if (input.value == 14){
@@ -58,7 +61,13 @@ button.addEventListener('click', () => {
         console.log(roll2)
         roll3 = (rollDice(4, 6));
         console.log(roll3)
-        rollaverage = Math.ceil((14+ roll1 +roll2+ roll3)/4);
+        rollaverage = Math.ceil((roll1 +roll2+ roll3)/3);
         console.log("average: " + rollaverage)
     }
+    result1.textContent = ("Roll 1: " + roll1);
+    result2.textContent = ("Roll 2: " + roll2);
+    result3.textContent = ("Roll 3: " + roll3);
+    average.textContent = ("Estimated Humanity Loss: " + rollaverage);
+
 });
+
